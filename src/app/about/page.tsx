@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import { PageIntro } from "@/components/page-intro";
 
 export const metadata: Metadata = {
@@ -9,30 +10,42 @@ export const metadata: Metadata = {
 
 export default function AboutPage() {
   return (
-    <main>
+    <main className="about-page">
       <PageIntro
         description="A career that began close to customers and grew through people leadership, systems responsibility, application development, and public service."
         eyebrow="ABOUT PATTI"
         title="A practical path from customer needs to technology leadership."
       />
 
-      <section className="content-section">
-        <h2>Experience from every side of the work</h2>
-        <p>
-          Patti&apos;s professional journey at AT&T has moved through customer
-          service, call-center supervision, systems administration, and
-          full-stack application development. That progression informs how she
-          approaches technology: understand the people doing the work, clarify
-          the business need, and build a solution that can be used and supported.
-        </p>
-        <p>
-          In her current role as Lead Applications Developer in Finance, she
-          works with clients to translate requirements into application
-          designs, data access, and delivery across the software development
-          lifecycle. Her experience includes developing more than 50
-          applications and an enterprise solution used by more than 14,000
-          people.
-        </p>
+      <section className="profile-feature">
+        <Image
+          alt="Patti Thanos in a blue blazer against a light gray background"
+          className="profile-feature-image"
+          height={792}
+          loading="eager"
+          src="/images/thanos_grayBG.png"
+          unoptimized
+          width={792}
+        />
+        <div className="profile-feature-copy">
+          <p className="eyebrow">EXPERIENCE FROM EVERY SIDE OF THE WORK</p>
+          <h2>A career shaped by people, systems, and delivery.</h2>
+          <p>
+            Patti&apos;s professional journey at AT&T has moved through customer
+            service, call-center supervision, systems administration, and
+            full-stack application development. That progression informs how she
+            approaches technology: understand the people doing the work, clarify
+            the business need, and build a solution that can be used and supported.
+          </p>
+          <p>
+            In her current role as Lead Applications Developer in Finance, she
+            works with clients to translate requirements into application
+            designs, data access, and delivery across the software development
+            lifecycle. Her experience includes developing more than 50
+            applications and an enterprise solution used by more than 14,000
+            people.
+          </p>
+        </div>
       </section>
 
       <section className="story-grid content-section" aria-label="Professional approach">
