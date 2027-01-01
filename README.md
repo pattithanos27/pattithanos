@@ -69,6 +69,8 @@ generalized and contain no customer data, internal prompts, source code,
 proprietary architecture, or unapproved outcomes. The AI demonstration is
 explicitly labeled as simulated and does not call an AI or email service.
 
-## Local Git
+## GitHub repository
 
-This project uses a local Git repository. No remote repository is configured.
+This project is hosted at
+[github.com/pattithanos27/pattithanos](https://github.com/pattithanos27/pattithanos).
+The local `main` branch uses that repository as its `origin` remote.

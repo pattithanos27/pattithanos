@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import { PageIntro } from "@/components/page-intro";
 
 export const metadata: Metadata = {
@@ -9,7 +10,7 @@ export const metadata: Metadata = {
 
 export default function LeadershipPage() {
   return (
-    <main>
+    <main className="leadership-page">
       <PageIntro
         description="Leadership shaped by employee supervision, cross-functional delivery, public governance, and a commitment to serving others."
         eyebrow="LEADERSHIP & COMMUNITY"
@@ -55,14 +56,24 @@ export default function LeadershipPage() {
         </article>
       </section>
 
-      <section className="content-section">
-        <h2>A collaborative leadership philosophy</h2>
-        <p>
-          Patti&apos;s approach is grounded in perseverance, adaptability,
-          innovation, and practical problem-solving. She works to bring people
-          together around common objectives and to connect decisions with the
-          needs of the teams and communities they affect.
-        </p>
+      <section className="leadership-philosophy content-section">
+        <div>
+          <h2>A collaborative leadership philosophy</h2>
+          <p>
+            Patti&apos;s approach is grounded in perseverance, adaptability,
+            innovation, and practical problem-solving. She works to bring people
+            together around common objectives and to connect decisions with the
+            needs of the teams and communities they affect.
+          </p>
+        </div>
+        <Image
+          alt="Patti Thanos presenting an idea"
+          className="leadership-philosophy-image"
+          height={1084}
+          src="/images/patti-leadership.png"
+          unoptimized
+          width={1448}
+        />
       </section>
     </main>
   );

@@ -12,8 +12,6 @@ export const navigation = [
   { href: "/", label: "Home" },
   { href: "/about/", label: "About" },
   { href: "/resume/", label: "Resume" },
-  { href: "/portfolio/", label: "Portfolio" },
-  { href: "/ai-innovation/", label: "AI & Innovation" },
   { href: "/leadership/", label: "Leadership" },
   { href: "/contact/", label: "Contact" },
 ];
@@ -91,69 +89,63 @@ export function filterPortfolioProjects(
 
 export const careerTimeline = [
   {
-    organization: "Orland School District 135",
-    location: "Orland Park, Illinois",
-    title: "School Board Member",
-    dates: "April 2023 - Present",
+    organization: "AT&T",
+    location: "Chicago, Illinois",
+    title: "Lead Applications Developer (Finance)",
+    dates: "2011 - Current",
     description:
-      "Serve on a seven-member elected board representing the community in public-school governance.",
+      "Lead application delivery and technology modernization through hands-on development, AI initiatives, and partnership with business teams.",
     highlights: [
-      "Contribute to district policy, mission, vision, and strategic goals.",
-      "Participate in superintendent oversight and performance evaluation.",
-      "Review and monitor the annual budget and tax rate.",
-      "Consider student and community needs in board decisions.",
+      "Selected to help lead AT&T's technology modernization, introducing AI tools, improving development processes, and creating training resources.",
+      "Played a key technical leadership role in developing AT&T's first agentic AI Finance application, automating bank reconciliation, journal entries, and other financial processes.",
+      "Led the development of Human-in-the-Loop (HITL) controls, AI safeguards, and reusable frameworks to support secure and consistent AI development.",
+      "Managed and maintained more than 50 legacy applications while taking on new AI development initiatives.",
+      "Led full-stack development of more than 50 enterprise applications across AT&T.",
+      "Partnered with business teams to define requirements, guide technical solutions, and deliver applications that meet business needs.",
+      "Designed and developed an enterprise-wide application and database supporting more than 14,000 users across AT&T departments.",
+    ],
+  },
+  {
+    organization: "Orland School D135",
+    location: "Orland Park, IL",
+    title: "School Board Member",
+    dates: "2023 - Current",
+    description:
+      "Serve the community as one of seven elected officials and Board Secretary on the local school board for a K-8 public school district.",
+    highlights: [
+      "Serve the community as one of seven elected officials on the local school board in a K-8 public school district.",
+      "Adopt and write policies under Illinois state laws and regulations for the management and governance of a public-school district serving more than 5,200 students.",
+      "Direct the superintendent, as chief executive officer, in managing day-to-day district operations and carrying out written policies.",
+      "Establish goals, mission, and vision for the school district.",
     ],
   },
   {
     organization: "AT&T",
     location: "Chicago, Illinois",
-    title: "Lead Applications Developer (Finance)",
-    dates: "November 2011 - Present",
-    description:
-      "Provide full-stack application solutions and coordinate work across the software development lifecycle.",
-    highlights: [
-      "Translate client requirements into application and data-access designs.",
-      "Designed and developed more than 50 applications across AT&T departments.",
-      "Developed an application and database adopted as a global solution used by more than 14,000 users.",
-      "Investigate and resolve user issues for existing applications.",
-    ],
-  },
-  {
-    organization: "AT&T",
-    location: "Hoffman Estates, Illinois",
-    title: "Systems Administrator (Credit & Collections)",
-    dates: "March 2008 - November 2011",
+    title: "Systems Administrator",
+    dates: "2008 - 2011",
     description:
       "Supported call-center strategies and systems, account workflows, and user acceptance testing.",
     highlights: [
-      "Designed a Microsoft Access dispute-management database used by 1,000 users.",
-      "Led user acceptance testing during multiple call-center conversions.",
-      "Developed and implemented STRATA/CACS changes for business and consumer systems.",
+      "Designed and developed a Microsoft Access dispute-management database used by more than 1,000 people.",
+      "Managed call-center strategies and system performance to improve operational efficiency and customer service.",
+      "Led user acceptance testing for multiple call-center conversions.",
+      "Monitored account workflows and collection strategies within Collection Management Systems.",
+      "Led development of model-based decision software that generated visual diagrams for business and consumer operations.",
     ],
   },
   {
     organization: "AT&T",
-    location: "Hoffman Estates, Illinois",
-    title: "Call Center Supervisor (Credit & Collections)",
-    dates: "February 1998 - March 2008",
+    location: "Chicago, Illinois",
+    title: "Call Center Supervisor",
+    dates: "1998 - 2008",
     description:
-      "Led daily call-center operations and supervised a team of 24 IBEW employees.",
+      "Led and supervised a team of 24 IBEW union employees, providing daily direction, coaching, and performance support.",
     highlights: [
-      "Managed workload distribution across inbound and outbound teams.",
-      "Handled escalations and supported employee performance.",
-      "Conducted call observations and provided employee feedback.",
-    ],
-  },
-  {
-    organization: "AT&T",
-    location: "Chicago Heights, Illinois",
-    title: "Call Center Representative (Credit & Collections)",
-    dates: "June 1994 - February 1998",
-    description:
-      "Worked directly with customers on billing questions, payment arrangements, and account support.",
-    highlights: [
-      "Analyzed customer accounts and provided billing solutions.",
-      "Worked toward call performance and customer satisfaction objectives.",
+      "Managed daily workloads across inbound and outbound call-center teams.",
+      "Resolved escalated customer issues and led call-center strategies to improve performance and customer satisfaction.",
+      "Conducted monthly call observations, providing employee feedback and coaching.",
+      "Managed team performance and collection strategies to meet monthly objectives.",
     ],
   },
 ];
@@ -179,6 +171,30 @@ export const skillGroups = [
     title: "Creative software",
     skills: ["Adobe Photoshop", "Dreamweaver", "Illustrator", "Premiere Pro", "InDesign"],
   },
+  {
+    title: "Server & network operations",
+    skills: [
+      "Server maintenance",
+      "Security patching",
+      "Windows",
+      "Azure",
+      "Linux",
+      "Operating systems",
+      "Network services",
+      "System configuration",
+    ],
+  },
+];
+
+export const resumeSkillSummary = [
+  "Software Development",
+  "Programming & Analytics",
+  "Database Management",
+  "AI & Automation",
+  "Full Stack Development",
+  "UI/UX Design",
+  "App Integration",
+  "Technical Solutions",
 ];
 
 export const contactDetails = {
